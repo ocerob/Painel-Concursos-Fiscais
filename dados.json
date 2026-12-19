@@ -1,63 +1,112 @@
 {
  "meta": {
-  "edicao": "2026-12-08",
-  "atualizadoEm": "2026-12-08"
+  "edicao": "2026-12-19",
+  "atualizadoEm": "2026-12-19"
  },
  "news": [
   {
-   "date": "2026-12-07",
-   "title": "Receita Federal — contrato com a FGV formalizado",
-   "tag": "Contrato publicado",
+   "date": "2026-12-19",
+   "title": "ISS Santa Luzia (MG) — Concurso suspenso",
+   "tag": "Suspenso",
    "warn": true,
-   "text": "Contrato Administrativo nº 34/2026, celebrado em 04/12, com extrato no DOU em 07/12. Vigência até 04/12/2028 e valor de R$ 4.624.920,00. O edital segue previsto para dezembro, sem data oficial.",
-   "source": "Receita Federal (DOU)",
+   "text": "A suspensão do Edital 01/2026 foi informada em 19/12. As inscrições estavam previstas de 17/12 a 15/01/2027 e a prova, em 14/03/2027. O ato oficial e o novo cronograma ainda não foram localizados.",
+   "source": "Informação recebida pelo boletim"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Receita Federal — Edital publicado",
+   "tag": "Edital publicado",
+   "warn": true,
+   "text": "Edital nº 1/2026 com 146 vagas (30 Auditor-Fiscal e 116 Analista-Tributário), banca FGV. Inscrições de 21/12 a 04/02/2027 e provas em 21/03/2027. Taxa de R$ 230 (Auditor) e R$ 130 (Analista).",
+   "source": "Receita Federal / FGV",
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/servidores/concurso-publico-2026/concurso-publico-2026"
   },
   {
-   "date": "2026-12-07",
-   "title": "ISS Curitiba (PR) — Prova aplicada; recursos até 09/12",
-   "tag": "Prova e recursos",
+   "date": "2026-12-15",
+   "title": "ISS Lagoa Santa (MG) — Concurso suspenso",
+   "tag": "Suspenso",
    "warn": true,
-   "text": "A prova de 06/12 foi aplicada, e a FAFIPA publicou o gabarito preliminar em 07/12. Recursos de 08 a 09/12; resultado preliminar em 06/01/2027.",
-   "source": "FAFIPA"
+   "text": "O Decreto nº 6.263 suspendeu temporariamente o Edital nº 001/2026, antes da abertura das inscrições, para revisar vagas e critérios. Não há nova data; a retomada depende de novo ato.",
+   "source": "Prefeitura de Lagoa Santa / IBGP",
+   "url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=791"
   },
   {
-   "date": "2026-12-07",
-   "title": "ISS Osasco (SP) — Edital publicado",
-   "tag": "Novo registro",
-   "text": "Fiscal Tributário – 1ª Classe, 8 vagas, Vunesp. Inscrições de 09/12 a 18/01/2027; prova em 07/03/2027. Cargo tributário correlato, não Auditor Fiscal.",
-   "source": "Prefeitura de Osasco"
+   "date": "2026-12-14",
+   "title": "SEFAZ-RS — Edital será reavaliado em janeiro",
+   "tag": "Possível adiamento",
+   "text": "O futuro secretário da Fazenda disse que a decisão sobre o edital só sai a partir de janeiro de 2027. A FCC segue contratada, e não há cancelamento formal.",
+   "source": "Folha Dirigida / Direção Concursos"
   },
   {
-   "date": "2026-12-03",
-   "title": "SEFAZ-AL — Locais de prova em 11/12",
-   "tag": "Prova se aproxima",
-   "text": "O Edital nº 6 do Cebraspe informa a consulta aos locais da prova objetiva a partir de 11/12. Objetiva em 20/12 e discursiva em 10/01/2027.",
-   "source": "Cebraspe"
+   "date": "2026-12-12",
+   "title": "SEFAZ-BA — Contrato com a Cesgranrio",
+   "tag": "Banca contratada",
+   "text": "O extrato do contrato saiu no Diário Oficial em 12/12. São 187 vagas: 100 de Auditor Fiscal e 87 de Agente de Tributos. Edital sem data oficial.",
+   "source": "Folha Dirigida / Magistrar"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Novos editais municipais: Parintins, Extrema e Betânia do Piauí",
+   "tag": "Novos registros",
+   "text": "Parintins (FGV; 4 vagas de Fiscal de Tributos; inscrições de 21/12 a 21/01), Extrema (Consulplan; 4 vagas de Auditor; inscrições em fevereiro) e Betânia do Piauí (1 vaga; prova em 17/01/2027).",
+   "source": "Editais das prefeituras e bancas"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "SimPIAUÍ e Itaitinga entram no acompanhamento",
+   "tag": "Banca definida",
+   "text": "O SimPIAUÍ 2027 reúne 30 prefeituras e abre inscrições em 23/12. Em Itaitinga (CE), a IDIB foi escolhida como banca, e a lei criou 4 cargos de Auditor Fiscal de Tributos.",
+   "source": "COPESE/UFPI; Diário Oficial de Itaitinga"
   }
  ],
  "contests": [
   {
    "sphere": "Federal",
    "name": "Receita Federal",
-   "stage": 2,
-   "status": "Contrato com a FGV formalizado em 04/12; extrato publicado no DOU em 07/12",
+   "stage": 1,
+   "status": "Edital nº 1/2026 publicado em 18/12; inscrições a partir de 21/12",
    "cargo": "Auditor-Fiscal (30) e Analista-Tributário (116)",
-   "vagas": "30 + 116",
-   "education": "Nível superior",
-   "salary": "A confirmar no edital",
-   "bank": "FGV (Contrato nº 34/2026, R$ 4.624.920,00, vigência até 04/12/2028)",
-   "dates": "Edital previsto para dezembro/2026, sem data oficial",
-   "next": "Elaboração do edital e planejamento das fases",
-   "perspective": "A expectativa de edital em dezembro foi reforçada pela coordenadora da FGV, mas não é edital publicado. Mantida no estágio de banca definida.",
+   "vagas": "146 imediatas: 30 Auditor-Fiscal + 116 Analista-Tributário",
+   "education": "Superior em qualquer área reconhecida pelo MEC",
+   "salary": "Valor inicial no edital: Auditor R$ 22.921,71; Analista R$ 12.735,99",
+   "bank": "FGV (Contrato nº 34/2026)",
+   "dates": "Inscrições de 21/12/2026 (16h) a 04/02/2027 (16h); isenção até 05/01; provas em 21/03/2027",
+   "next": "Inscrever-se a partir de 21/12 (taxa de R$ 230 para Auditor e R$ 130 para Analista, com pagamento até 05/02/2027)",
+   "perspective": "Provas objetiva e discursiva em dois turnos (8h-12h e 15h-19h), em todas as capitais e no DF. A segunda etapa tem investigação social e curso de formação. Há reserva de vagas para PcD, pessoas negras, indígenas e quilombolas; a política de gênero prevê correção adicional de discursivas de candidatas habilitadas, sem reserva de vagas.",
    "source": "Receita Federal / Ministério da Fazenda",
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/servidores/concurso-publico-2026/concurso-publico-2026",
    "events": [
     {
-     "date": "2026-12",
-     "tipo": "previsao",
-     "label": "Edital previsto",
-     "obs": "FGV contratada; sem data oficial"
+     "date": "2026-12-21",
+     "tipo": "prazo",
+     "label": "Abertura das inscrições (16h)",
+     "obs": "Isenção também começa"
+    },
+    {
+     "date": "2027-01-05",
+     "tipo": "prazo",
+     "label": "Fim do pedido de isenção da taxa"
+    },
+    {
+     "date": "2027-02-04",
+     "tipo": "prazo",
+     "label": "Fim das inscrições (16h)"
+    },
+    {
+     "date": "2027-03-15",
+     "tipo": "prazo",
+     "label": "Divulgação dos locais de prova"
+    },
+    {
+     "date": "2027-03-21",
+     "tipo": "prova",
+     "label": "Provas objetiva e discursiva",
+     "obs": "Em dois turnos"
+    },
+    {
+     "date": "2027-03-23",
+     "tipo": "prazo",
+     "label": "Gabarito preliminar"
     }
    ]
   },
@@ -65,7 +114,7 @@
    "sphere": "Estaduais",
    "name": "SEFAZ-AL",
    "stage": 1,
-   "status": "Inscrições encerradas; locais de prova a partir de 11/12",
+   "status": "Locais de prova liberados; prova objetiva em 20/12",
    "cargo": "Auditor Fiscal da Administração Tributária Estadual",
    "vagas": "40 imediatas + 60 CR",
    "education": "Nível superior",
@@ -73,7 +122,7 @@
    "bank": "Cebraspe",
    "dates": "Edital nº 6 (03/12): locais em 11/12; objetiva 20/12/2026; discursiva 10/01/2027",
    "next": "Acompanhar locais e comunicados",
-   "perspective": "Fase pré-prova; inscrições encerradas em outubro.",
+   "perspective": "7.462 inscritos (divulgação do Cebraspe em 11/12), cerca de 186,55 candidatos por vaga imediata. Inscrições encerradas em outubro.",
    "source": "Gran Cursos",
    "url": "https://blog.grancursosonline.com.br/concurso-sefaz-al/",
    "events": [
@@ -124,22 +173,22 @@
    "sphere": "Estaduais",
    "name": "SEFAZ-BA",
    "stage": 2,
-   "status": "Cesgranrio escolhida como banca; edital previsto para novembro e ainda não publicado",
+   "status": "Contrato com a Cesgranrio assinado em 11/12; extrato publicado em 12/12",
    "cargo": "Auditor-Fiscal e Agente de Tributos Estaduais",
-   "vagas": "Formalmente divulgadas: 100 Auditor Fiscal + 87 Agente de Tributos (187). Notícias posteriores citam 100 para Agente; divergência a resolver no edital",
+   "vagas": "187: 100 Auditor Fiscal + 87 Agente de Tributos Estaduais (autorização do DOE de 24/03/2026); cadastro de reserva sem quantitativo definido",
    "education": "Conferir edital",
    "salary": "A confirmar por cargo",
-   "bank": "Fundação Cesgranrio (contratação reportada como concluída)",
-   "dates": "Sem cronograma oficial",
+   "bank": "Fundação Cesgranrio (contrato assinado em 11/12/2026)",
+   "dates": "Edital, inscrições e provas sem data oficial",
    "next": "Publicação do edital",
-   "perspective": "Processo avançado, mas sem edital publicado até 05/12.",
+   "perspective": "Notícias anteriores falavam em 200 vagas; o extrato e a contratação usam 187. Auditor Fiscal e Agente podem ter provas em datas distintas.",
    "source": "Imprensa especializada / Gran"
   },
   {
    "sphere": "Estaduais",
    "name": "SEFAZ-DF",
    "stage": 2,
-   "status": "Cebraspe contratado; ajustes de minuta e contrato até dezembro/2026",
+   "status": "Cebraspe contratado; Secretaria diz que o edital segue em elaboração",
    "cargo": "Auditor Fiscal da Receita do DF",
    "vagas": "265: 115 imediatas + 150 CR",
    "education": "Nível superior",
@@ -147,22 +196,22 @@
    "bank": "Cebraspe (contrato firmado)",
    "dates": "Sem data de edital, inscrição ou prova",
    "next": "Publicar edital e cronograma",
-   "perspective": "Processo avançado, sem data oficial de inscrições.",
+   "perspective": "Em 16/12 a Secretaria de Economia informou que o edital normativo está em elaboração e que não há previsão de publicação. A autorização é de 23/12/2024.",
    "source": "Gran / acompanhamento especializado"
   },
   {
    "sphere": "Estaduais",
    "name": "SEFAZ-RS",
    "stage": 2,
-   "status": "FCC contratada (autorização em 24/09/2026); edital pendente",
+   "status": "FCC contratada; o novo secretário avaliará o edital a partir de janeiro de 2027",
    "cargo": "Auditor-Fiscal e Analista Tributário",
    "vagas": "46 previstas: 29 Auditor Fiscal + 17 Analista Tributário (proposta técnica)",
    "education": "Nível superior",
    "salary": "Referências divulgadas: Auditor R$ 39.877,31; Analista R$ 17.687,12 (composição a confirmar no edital)",
    "bank": "FCC (contrato nº 26/04/031 formalizado em novembro; início do serviço autorizado em 10/11)",
    "dates": "Sem data de edital; contrato com validade até nov/2029",
-   "next": "Publicação do edital",
-   "perspective": "46 vagas somam os dois cargos; não são todas de Auditor.",
+   "next": "Aguardar a avaliação da nova gestão estadual em janeiro/2027",
+   "perspective": "O futuro secretário, Cláudio Branchieri, disse em 14/12 que a decisão sobre o edital só sai a partir de janeiro, após diagnóstico de pessoal e orçamento. Não há cancelamento nem suspensão formal. 46 vagas somam os dois cargos; não são todas de Auditor.",
    "source": "Acompanhamento especializado"
   },
   {
@@ -199,7 +248,7 @@
    "sphere": "Municipais",
    "name": "ISS Curitiba (PR)",
    "stage": 1,
-   "status": "Prova aplicada em 06/12; recursos contra o gabarito de 08 a 09/12",
+   "status": "Prova aplicada em 06/12; gabarito preliminar divulgado; recursos encerrados em 09/12",
    "cargo": "Auditor Fiscal de Tributos Municipais",
    "vagas": "10",
    "education": "Nível superior",
@@ -207,7 +256,7 @@
    "bank": "Fundação FAFIPA",
    "dates": "Prova aplicada em 06/12/2026; resultado preliminar 06/01/2027; definitivo previsto para 14/01; homologação prevista em 25/02/2027",
    "next": "Acompanhar recursos (até 09/12) e o resultado preliminar de 06/01/2027",
-   "perspective": "A FAFIPA publicou gabarito preliminar e caderno em 07/12. R$ 18.352,33 é o vencimento-base de R$ 14.117,18 mais 30% de gratificação técnica.",
+   "perspective": "Resultado preliminar em 06/01/2027, definitivo previsto para 14/01 e homologação prevista em 25/02. R$ 18.352,33 é o vencimento-base de R$ 14.117,18 mais 30% de gratificação técnica.",
    "source": "Portal oficial / edital",
    "url": "https://concursos.curitiba.pr.gov.br/documento/00/0/2026/5/72/1/1",
    "events": [
@@ -280,71 +329,35 @@
    "sphere": "Municipais",
    "name": "ISS Lagoa Santa (MG)",
    "stage": 1,
-   "status": "Edital publicado; inscrições futuras",
+   "status": "Edital publicado, mas suspenso temporariamente pelo Decreto nº 6.263 (15/12/2026)",
    "cargo": "Auditor Fiscal da Receita Municipal",
    "vagas": "1 + CR divulgado",
    "education": "Nível superior; conferir Anexo I",
    "salary": "R$ 5.021,11",
    "bank": "IBGP",
-   "dates": "Inscrições 16/12/2026 a 18/01/2027; prova 21/02/2027",
-   "next": "Acompanhar retificações e abertura do sistema",
-   "perspective": "Edital já publicado, não é mera previsão. Mantido em 'editais publicados' por falta de etapa própria para inscrições futuras.",
+   "dates": "Cronograma original (inscrições de 16/12 a 18/01; prova em 21/02/2027) suspenso; sem nova data",
+   "next": "Aguardar ato de retomada, eventual retificação e novo cronograma",
+   "perspective": "O decreto suspendeu o Edital nº 001/2026, inclusive a abertura das inscrições, para revisar o quantitativo e a distribuição das vagas e os critérios. A suspensão ocorreu antes do início das inscrições e foi confirmada no site do IBGP. Não é cancelamento; algumas páginas de notícias ainda mostram as datas antigas.",
    "source": "Prefeitura de Lagoa Santa / IBGP",
    "url": "https://www.lagoasanta.mg.gov.br/concursos-e-processos-seletivos/12776-concurso-publico-001-2026",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "tipo": "prazo",
-     "label": "Início das inscrições",
-     "obs": "Até 18/01/2027"
-    },
-    {
-     "date": "2027-01-18",
-     "tipo": "prazo",
-     "label": "Fim das inscrições"
-    },
-    {
-     "date": "2027-02-21",
-     "tipo": "prova",
-     "label": "Prova",
-     "obs": "Conforme edital municipal"
-    }
-   ]
+   "events": []
   },
   {
    "sphere": "Municipais",
    "name": "ISS Santa Luzia (MG)",
    "stage": 1,
-   "status": "Edital publicado; inscrições futuras",
+   "status": "Edital publicado, mas suspenso temporariamente (informado em 19/12/2026)",
    "cargo": "Fiscal de Tributos",
    "vagas": "1 vaga",
    "education": "Conferir Anexo I do edital",
    "salary": "Vencimento-base R$ 1.622,41 (gratificação e auxílio a conferir)",
    "bank": "COTEC/FADENOR",
-   "dates": "Inscrições 17/12/2026 a 15/01/2027; prova 14/03/2027",
-   "next": "Conferir atribuições, escolaridade e remuneração",
-   "perspective": "Cargo tributário correlato (Fiscal de Tributos), não Auditor Fiscal. Mantido em 'editais publicados' por falta de etapa própria para inscrições futuras.",
+   "dates": "Cronograma original (inscrições de 17/12/2026 a 15/01/2027; prova em 14/03/2027) suspenso; sem nova data",
+   "next": "Aguardar o ato oficial de suspensão, eventual retomada e novo cronograma",
+   "perspective": "Suspensão informada em 19/12/2026; o ato oficial não foi localizado nesta rodada. Cargo tributário correlato (Fiscal de Tributos), não Auditor Fiscal. Suspensão não é cancelamento.",
    "source": "COTEC/FADENOR",
    "url": "https://www.cotec.fadenor.com.br/informacoes/36/",
-   "events": [
-    {
-     "date": "2026-12-17",
-     "tipo": "prazo",
-     "label": "Início das inscrições",
-     "obs": "Até 15/01/2027"
-    },
-    {
-     "date": "2027-01-15",
-     "tipo": "prazo",
-     "label": "Fim das inscrições"
-    },
-    {
-     "date": "2027-03-14",
-     "tipo": "prova",
-     "label": "Prova",
-     "obs": "Conforme cronograma COTEC"
-    }
-   ]
+   "events": []
   },
   {
    "sphere": "Municipais",
@@ -390,14 +403,14 @@
    "sphere": "Municipais",
    "name": "ISS Caruaru (PE)",
    "stage": 1,
-   "status": "Provas realizadas em 29/11; gabaritos preliminares divulgados em 30/11",
+   "status": "Provas aplicadas em 29/11; gabaritos preliminares divulgados e recursos em 01 a 02/12",
    "cargo": "Auditor Fiscal e Analista Fiscal",
    "vagas": "10 Auditor Fiscal + 10 Analista Fiscal (Analista é carreira correlata)",
    "education": "Conferir por cargo",
    "salary": "Auditor: referência de R$ 6.000,00; Analista: R$ 2.500,00 (conferir gratificações no edital)",
    "bank": "IBAM",
-   "dates": "Provas previstas para 29/11/2026",
-   "next": "Acompanhar recursos e resultados",
+   "dates": "Provas aplicadas em 29/11/2026",
+   "next": "Acompanhar resultado das provas objetiva e discursiva e a etapa de títulos",
    "perspective": "Analista Fiscal é carreira correlata, não Auditor. A realização das provas deduz-se das referências do boletim de 08/12 (gabaritos preliminares de 30/11).",
    "source": "Acompanhamento especializado",
    "events": [
@@ -791,15 +804,15 @@
    "sphere": "Municipais",
    "name": "ISS Nova Pádua (RS)",
    "stage": 1,
-   "status": "Inscrições encerradas em 19/11",
+   "status": "Prova objetiva aplicada em 13/12; aguardar gabarito, recursos e resultado",
    "cargo": "Auditor Tributário",
    "vagas": "Cadastro de reserva",
    "education": "Superior em Contabilidade, Economia, Administração ou Direito",
    "salary": "R$ 9.113,48 (40 horas semanais)",
    "bank": "Fundatec",
-   "dates": "Inscrições até 19/11/2026; prova 13/12/2026",
-   "next": "Prova objetiva em 13/12/2026",
-   "perspective": "Edital vigente. Registro mantido mesmo sendo município de pequeno porte.",
+   "dates": "Inscrições encerradas em 19/11; prova objetiva aplicada em 13/12/2026",
+   "next": "Acompanhar gabarito, recursos e resultado",
+   "perspective": "Fase pós-prova; cadastro de reserva, sem vaga imediata.",
    "source": "Painel de acompanhamento de 02/11/2026",
    "events": [
     {
@@ -966,16 +979,16 @@
   {
    "sphere": "Municipais",
    "name": "ISS Osasco (SP)",
-   "stage": 1,
-   "status": "Edital publicado; inscrições de 09/12/2026 a 18/01/2027",
+   "stage": 0,
+   "status": "Inscrições abertas (09/12/2026 a 18/01/2027)",
    "cargo": "Fiscal Tributário – 1ª Classe — cargo tributário municipal, não Auditor Fiscal",
    "vagas": "8 (5 ampla concorrência, 2 PNI e 1 PcD)",
-   "education": "Superior completo; 40 horas semanais",
+   "education": "Superior completo em qualquer área; 40 horas semanais",
    "salary": "R$ 8.856,70 + Gratificação de Produtividade Fiscal Tributária Individual (composição conforme regras legais)",
    "bank": "Vunesp",
    "dates": "Inscrições de 09/12/2026 a 18/01/2027; prova objetiva em 07/03/2027",
-   "next": "Inscrever-se a partir de 09/12 (isenção até 10/12)",
-   "perspective": "Concurso Público nº 003/2026, edital publicado em 23/11 e divulgado pela prefeitura em 07/12.",
+   "next": "Inscrever-se até 18/01/2027",
+   "perspective": "Concurso Público nº 003/2026. Cargo de Fiscal Tributário, não Auditor Fiscal.",
    "source": "Prefeitura de Osasco; boletim de 08/12/2026",
    "events": [
     {
@@ -1000,20 +1013,212 @@
      "label": "Prova objetiva"
     }
    ]
+  },
+  {
+   "sphere": "Municipais",
+   "name": "ISS Saudades (SC)",
+   "stage": 0,
+   "status": "Inscrições abertas (15/12/2026 a 12/01/2027)",
+   "cargo": "Auditor Fiscal de Tributos",
+   "vagas": "Cadastro de reserva, sem vaga imediata",
+   "education": "Superior, conforme edital",
+   "salary": "R$ 7.414,38 (40 horas) + benefícios",
+   "bank": "Unioeste (COGEPS)",
+   "dates": "Inscrições de 15/12/2026 a 12/01/2027; prova objetiva em 31/01/2027; gabarito preliminar em 01/02",
+   "next": "Inscrever-se até 12/01/2027",
+   "perspective": "Edital nº 028/2026 (Contrato nº 119/2026 com a Unioeste). O mesmo edital tem outros cargos; só Auditor Fiscal de Tributos entra no painel.",
+   "events": [
+    {
+     "date": "2027-01-12",
+     "tipo": "prazo",
+     "label": "Fim das inscrições"
+    },
+    {
+     "date": "2027-01-31",
+     "tipo": "prova",
+     "label": "Prova objetiva"
+    }
+   ],
+   "url": "https://www.agrobase.com.br/concursos/2026/prefeitura-saudades-sc-concurso-028-2026/",
+   "source": "Boletim de 19/12/2026, conferido na web em 19/12/2026"
+  },
+  {
+   "sphere": "Municipais",
+   "name": "ISS Parintins (AM)",
+   "stage": 1,
+   "status": "Edital publicado em 14/12; inscrições abrem em 21/12",
+   "cargo": "Fiscal de Tributos Municipal (o Técnico de Tributos Municipal, de nível médio, é cargo correlato)",
+   "vagas": "4 imediatas (3 ampla concorrência + 1 PcD)",
+   "education": "Superior em Ciências Econômicas, Administração ou Ciências Contábeis",
+   "salary": "R$ 2.000,00 de vencimento-base, conforme o boletim de 19/12; o edital original não trazia tabela salarial e a prefeitura anunciou atualização",
+   "bank": "FGV",
+   "dates": "Inscrições de 21/12/2026 (16h) a 21/01/2027 (16h, horário local); prova objetiva em 16/05/2027 (algumas fontes citam 09/05)",
+   "next": "Inscrever-se a partir de 21/12 e confirmar a data da prova",
+   "perspective": "Edital nº 01/2026 com 301 vagas em 45 cargos. Taxa de R$ 130 (superior) e R$ 100 (médio). Fontes divergem sobre a data da prova (16/05 ou 09/05/2027). Fiscal de Tributos tem avaliação de títulos.",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "tipo": "prazo",
+     "label": "Abertura das inscrições (16h)",
+     "obs": "Isenção de 21 a 29/12"
+    },
+    {
+     "date": "2027-01-21",
+     "tipo": "prazo",
+     "label": "Fim das inscrições (16h)"
+    },
+    {
+     "date": "2027-05-16",
+     "tipo": "prova",
+     "label": "Prova objetiva",
+     "obs": "Fontes divergem: 09/05; confirmar"
+    }
+   ],
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pref-parintins_vf.pdf",
+   "source": "Boletim de 19/12/2026, conferido na web em 19/12/2026"
+  },
+  {
+   "sphere": "Municipais",
+   "name": "ISS Extrema (MG)",
+   "stage": 1,
+   "status": "Edital publicado em 08/12; inscrições a partir de 10/02/2027",
+   "cargo": "Auditor Fiscal de Tributos Municipais",
+   "vagas": "4 imediatas",
+   "education": "Administração ou Ciências Contábeis, com pós-graduação em Direito Tributário ou Ciências Contábeis, CNH A e B e registro no conselho (requisitos do boletim; conferir no edital)",
+   "salary": "R$ 8.301,13 de vencimento básico + vale-alimentação e vale-refeição somados de R$ 1.050,00",
+   "bank": "Instituto Consulplan",
+   "dates": "Inscrições de 10/02 a 11/03/2027; provas em 18 e 25/04/2027 (Auditor Fiscal em 18/04)",
+   "next": "Aguardar a abertura das inscrições em 10/02/2027",
+   "perspective": "Concurso Público nº 1/2026, com 474 vagas em todos os cargos. Taxa de R$ 100 para nível superior.",
+   "events": [
+    {
+     "date": "2027-02-10",
+     "tipo": "prazo",
+     "label": "Abertura das inscrições"
+    },
+    {
+     "date": "2027-03-11",
+     "tipo": "prazo",
+     "label": "Fim das inscrições"
+    },
+    {
+     "date": "2027-04-18",
+     "tipo": "prova",
+     "label": "Provas objetiva e discursiva do cargo"
+    }
+   ],
+   "url": "https://blog.grancursosonline.com.br/concurso-extrema-mg/",
+   "source": "Boletim de 19/12/2026, conferido na web em 19/12/2026"
+  },
+  {
+   "sphere": "Municipais",
+   "name": "ISS Betânia do Piauí (PI)",
+   "stage": 1,
+   "status": "Inscrições encerradas em 15/12; prova em 17/01/2027",
+   "cargo": "Auditor Fiscal",
+   "vagas": "1 imediata + cadastro de reserva",
+   "education": "Superior em qualquer área",
+   "salary": "R$ 2.500,00 (40 horas)",
+   "bank": "Comissão organizadora municipal (sem banca externa indicada)",
+   "dates": "Lista preliminar de inscrições 21/12; locais 05/01/2027; prova objetiva 17/01/2027; gabarito preliminar previsto para 19/01",
+   "next": "Acompanhar a lista preliminar de inscrições (21/12) e os locais de prova",
+   "perspective": "Edital nº 001/2026; prova com 50 questões. Último dia de pagamento foi 16/12.",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "tipo": "prazo",
+     "label": "Divulgação preliminar das inscrições"
+    },
+    {
+     "date": "2026-12-29",
+     "tipo": "prazo",
+     "label": "Resultado definitivo das inscrições e homologação"
+    },
+    {
+     "date": "2027-01-05",
+     "tipo": "prazo",
+     "label": "Locais e horários de prova"
+    },
+    {
+     "date": "2027-01-17",
+     "tipo": "prova",
+     "label": "Prova objetiva"
+    }
+   ],
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-betania-do-piaui-abre-concurso-com-1-vaga",
+   "source": "Boletim de 19/12/2026, conferido na web em 19/12/2026"
+  },
+  {
+   "sphere": "Municipais",
+   "name": "ISS Itaitinga (CE)",
+   "stage": 2,
+   "status": "IDIB escolhida como banca; contrato a assinar; edital sem data",
+   "cargo": "Auditor Fiscal de Tributos e Fiscal de Tributos",
+   "vagas": "Cargos criados em lei: 4 Auditor Fiscal + 6 Fiscal de Tributos (não são vagas confirmadas em edital)",
+   "education": "Auditor: Direito, Ciências Contábeis, Administração ou Economia; Fiscal: ensino médio",
+   "salary": "R$ 8.390,61 (Auditor) e R$ 2.997,93 (Fiscal), pela tabela da lei",
+   "bank": "IDIB (dispensa de licitação nº 041201-DL, ratificada em 04/12/2026, R$ 1.190.000,00)",
+   "dates": "Sem cronograma",
+   "next": "Assinatura do contrato e definição de cargos, vagas e cronograma",
+   "perspective": "A Lei Complementar nº 15/2025 criou 1.402 cargos no total. Cargos criados em lei não são vagas de edital.",
+   "url": "https://profbrunobezerra.com.br/concursos-fiscais/",
+   "source": "Boletim de 19/12/2026, conferido na web em 19/12/2026"
+  },
+  {
+   "sphere": "Municipais",
+   "name": "SimPIAUÍ 2027 (PI)",
+   "stage": 2,
+   "status": "Regulamento geral publicado em 09/12; editais municipais previstos até 23/12",
+   "cargo": "Cargos fiscais tributários em seleções integradas, conforme o município",
+   "vagas": "Quadro preliminar tributário: 22 imediatas (13 superior, 9 médio/técnico) + 15 CR (8 superior, 7 médio/técnico). O programa reúne 30 prefeituras, com 2.071 vagas imediatas + 1.459 CR em todos os cargos",
+   "education": "Superior e médio/técnico, conforme o cargo",
+   "salary": "Preliminar: de R$ 1.615,78 a R$ 4.200,68, conforme município e cargo",
+   "bank": "COPESE/UFPI",
+   "dates": "Editais até 23/12/2026; inscrições de 23/12/2026 a 23/01/2027; isenção de 23 a 30/12; provas em 18/04 e 25/04/2027",
+   "next": "Acompanhar os editais municipais, que devem confirmar cargos, lotação e vagas",
+   "perspective": "Contado como um único acompanhamento integrado, não como 30 concursos. Campo Maior e União aparecem como previsões. O quadro é preliminar e não substitui os editais.",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "tipo": "prazo",
+     "label": "Editais municipais e abertura das inscrições",
+     "obs": "Previsto"
+    },
+    {
+     "date": "2027-01-23",
+     "tipo": "prazo",
+     "label": "Fim das inscrições"
+    },
+    {
+     "date": "2027-04-18",
+     "tipo": "prova",
+     "label": "1º ciclo de provas",
+     "obs": "Fundamental, médio e técnico"
+    },
+    {
+     "date": "2027-04-25",
+     "tipo": "prova",
+     "label": "2º ciclo de provas",
+     "obs": "Nível superior"
+    }
+   ],
+   "url": "https://www.apostilasopcao.com.br/blog/concurso-simpiaui/",
+   "source": "Boletim de 19/12/2026, conferido na web em 19/12/2026"
   }
  ],
  "notas": [
   "Inventário reconciliado, não um censo de todos os concursos fiscais do Brasil. A cobertura municipal é ampla, mas não exaustiva, e não foi possível comprovar a consulta integral aos 15 portais municipais fixos.",
-  "Nesta edição (08/12), as mudanças da semana (Receita Federal, Curitiba, Osasco e SEFAZ-AL) vêm de fontes oficiais citadas no boletim. Os demais registros mantêm o status anterior e não foram rechecados individualmente; a contagem é provisória.",
+  "Nesta edição (19/12), as mudanças recentes foram conferidas na web: Receita Federal, Lagoa Santa, SEFAZ-BA, SEFAZ-RS, SEFAZ-DF, Parintins, Extrema, Betânia do Piauí, Saudades, Itaitinga e SimPIAUÍ. Os demais registros mantêm o status anterior e não foram rechecados individualmente; a contagem é provisória.",
   "Cargos vagos, vagas imediatas, cadastro de reserva, posições criadas por lei e previsões são mantidos separados. Produtividade, gratificações e auxílios são distinguidos do vencimento-base; remuneração total potencial não é pagamento fixo garantido.",
-  "Carreiras correlatas, fora do núcleo de Auditor Fiscal tributário: SEFAZ-SC (Finanças Públicas), SEFAZ-SP (APOFP), SEFAZ-MA (Analista Executivo Fazendário), SEFAZ-MG (Gestor Fazendário), ISS Queimados (Agente Fiscal e Agente Fazendário), ISS Osasco e Santa Luzia (Fiscal Tributário) e ISS Caruaru (Analista Fiscal).",
-  "Fora do painel, segundo o boletim: ISS Itajaí (o edital de 2026 não traz Auditor Fiscal), Ponta Grossa, Caxias do Sul e Córrego Fundo (homologados), Parintins, Juazeiro, Belo Horizonte, Vila Velha, Várzea Grande, Niterói e Foz do Iguaçu (sem cargo fiscal ou edital confirmados), SEFAZ-GO e SEFA-PA (concursos anteriores homologados) e SEFAZ-RJ, RN, PI e SE (seleções anteriores em resultado, homologação ou validade).",
+  "Carreiras correlatas, fora do núcleo de Auditor Fiscal tributário: SEFAZ-SC (Finanças Públicas), SEFAZ-SP (APOFP), SEFAZ-MA (Analista Executivo Fazendário), SEFAZ-MG (Gestor Fazendário), ISS Queimados (Agente Fiscal e Agente Fazendário), ISS Osasco (Fiscal Tributário), ISS Santa Luzia (Fiscal de Tributos), ISS Caruaru (Analista Fiscal) e o Técnico de Tributos de Parintins.",
+  "Suspensão não é cancelamento: Lagoa Santa (decreto de 15/12), Santa Luzia (suspensão informada em 19/12, ato oficial ainda não localizado) e SEFAZ-MT (decisão judicial) ficam no inventário, sem datas ativas, até novo ato oficial. O SimPIAUÍ é contado como um acompanhamento integrado.",
+  "Fora do painel, segundo o boletim: ISS Itajaí (o edital de 2026 não traz Auditor Fiscal), Ponta Grossa, Caxias do Sul e Córrego Fundo (homologados), Juazeiro, Belo Horizonte, Vila Velha, Várzea Grande, Niterói e Foz do Iguaçu (sem cargo fiscal ou edital confirmados), SEFAZ-GO e SEFA-PA (concursos anteriores homologados) e SEFAZ-RJ, RN, PI e SE (seleções anteriores em resultado, homologação ou validade).",
   "Novo Hamburgo, Indaial e Sorocaba têm pendências de confirmação documental sobre homologação, contratação ou quantitativos."
  ],
  "panorama": {
   "periodo": "nov/2026 a out/2027",
-  "Federal": "Receita Federal: 146 vagas (30 Auditor-Fiscal e 116 Analista-Tributário). Contrato com a FGV formalizado em 04/12, com extrato no DOU em 07/12. Edital em elaboração, com expectativa para dezembro, sem data oficial.",
-  "Estaduais": "SEFAZ-RS (FCC), BA (Cesgranrio) e DF (Cebraspe) têm banca contratada e aguardam edital. AL tem prova em 20/12 e 10/01. CE e MT têm concursos em andamento, e o de MT está suspenso. O primeiro edital unificado do Maranhão não incluiu a SEFAZ.",
-  "Municipais": "Curitiba aplicou a prova em 06/12, e Nova Pádua faz a sua em 13/12. Osasco abre inscrições em 09/12, e Lagoa Santa e Santa Luzia em dezembro. Campinas, Cascavel, Pelotas, Blumenau e Sorocaba têm banca definida, sem edital."
+  "Federal": "Receita Federal: edital nº 1/2026 publicado em 18/12, com 146 vagas (30 Auditor-Fiscal e 116 Analista-Tributário), banca FGV. Inscrições de 21/12 a 04/02/2027 e provas previstas para 21/03/2027.",
+  "Estaduais": "SEFAZ-BA (Cesgranrio, 187 vagas) e DF (Cebraspe) têm banca contratada e aguardam edital, sem data. A nova gestão do RS reavaliará o edital em janeiro. AL tem prova em 20/12 e 10/01, e o concurso de MT segue suspenso.",
+  "Municipais": "Osasco e Saudades têm inscrições abertas, e Parintins abre em 21/12. Extrema inscreve em fevereiro, e o SimPIAUÍ de 23/12 a 23/01. Lagoa Santa e Santa Luzia estão suspensos. Campinas, Cascavel, Pelotas, Blumenau, Sorocaba e Itaitinga têm banca definida, sem edital."
  }
 }
